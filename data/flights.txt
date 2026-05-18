@@ -1,0 +1,4 @@
+F001|Vietnam Airlines|Ho Chi Minh|Ha Noi|02:10
+F002|Vietjet Air|Da Nang|Ho Chi Minh|01:25
+F003|Bamboo Airways|Ha Noi|Da Nang|01:20
+F004|Vietnam Airlines|Ho Chi Minh|Phu Quoc|01:05
